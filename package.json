@@ -4,6 +4,6 @@
   "private": true,
   "type": "module",
   "description": "Tiny TypeScript app used to demo DevDigest's GitHub Actions review.",
-  "scripts": { "build": "tsc -p tsconfig.json", "start": "node dist/index.js" },
+  "scripts": { "build": "tsc -p tsconfig.json", "start": "node dist/index.js", "test": "tsc -p tsconfig.json && node --test \"dist/**/*.test.js\"" },
   "devDependencies": { "typescript": "^5.7.2", "@types/node": "^22.10.0" }
 }
