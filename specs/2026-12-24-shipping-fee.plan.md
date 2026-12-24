@@ -27,7 +27,7 @@ None. The spec settles all the behaviour. R1 and R2 below are only proposals.
 ## Tasks
 - [x] T1 Shipping fee function → AC-1, AC-2, AC-3, AC-4 → `src/shipping.test.ts` › shippingFeeCents suite
 - [x] T2 `npm test` script on Node built-ins → AC-5 → `npm test` runs the T1 suite
-- [ ] T3 Verify (plan-verifier) → all ACs
+- [x] T3 Verify (plan-verifier) → all ACs
 
 ### T1. Shipping fee function [TDD] → AC-1, AC-2, AC-3, AC-4
 - Files: create `src/shipping.ts` and `src/shipping.test.ts`.
